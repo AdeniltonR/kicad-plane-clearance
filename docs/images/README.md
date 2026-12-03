@@ -1,0 +1,6 @@
+Put screenshots here / Coloque os prints aqui:
+
+- `main.png` — main window (table) / janela principal (tabela)
+- `edit-sides.png` — Edit sides… / Editar lados…
+- `isolation.png` — Isolate sides… / Isolação nos lados…
+- `toolbar.png` — toolbar button / botão na barra
